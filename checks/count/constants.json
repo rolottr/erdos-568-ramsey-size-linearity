@@ -1,0 +1,9 @@
+{
+  "script": "verify.py",
+  "script_sha256": "b9220eeef76fb09cda5c4efc7f2bd83d50a8d7baf0648eaf8f429a4a7aab0b4a",
+  "constants": {
+    "delta": "1/332",
+    "margin": "1/332",
+    "loss": "124"
+  }
+}

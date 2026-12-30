@@ -1,0 +1,11 @@
+name = "erdos568"
+version = "0.1.0"
+defaultTargets = ["E568"]
+
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures"
+rev = "d3b74b2516d5aff14ed558968a7459b6718af234"
+
+[[lean_lib]]
+name = "E568"

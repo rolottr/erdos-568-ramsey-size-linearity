@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this repository if you use the proof or verification scripts."
+title: "A power saving for Ramsey size linearity in Erdős problem 568"
+type: software
+authors:
+  - family-names: Martini
+    given-names: Nicolas Fernando
+    email: nmartini.dev@gmail.com
+version: 0.1.0
+license: Apache-2.0
+repository-code: "https://github.com/rolottr/erdos-568-ramsey-size-linearity"
