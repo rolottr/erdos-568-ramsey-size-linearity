@@ -37,7 +37,7 @@ The method draws on [Daniil Demin's sparsification](https://zenodo.org/records/2
 
 Two further references help explain the limits of these approaches.
 
-- [Alon's triangle-free Ramsey graphs](https://web.math.princeton.edu/`nalon/PDFS/r3k1.pdf) illustrate why density alone need not force a red triangle. The finite spectral check uses an Alon-type Cayley graph over $\mathbb F_{32}^3$. It provides no missing blue target.
+- [Alon's triangle-free Ramsey graphs](https://web.math.princeton.edu/~nalon/PDFS/r3k1.pdf) illustrate why density alone need not force a red triangle. The finite spectral check uses an Alon-type Cayley graph over $\mathbb F_{32}^3$. It provides no missing blue target.
 - [OpenAI math, problem 184](https://github.com/openai/math/blob/main/lean/docs/184.md) gives independence number at least $c_r N\log(d)/d$ for fixed $r\ge4$ in a $K_r$-free graph on $N$ vertices of average degree $d\ge2$. For a $G$-free host one can take $r=\max(4,|V(G)|)$. At $d=N^{2/3}$ the bound is only of order $N^{1/3}\log N$, insufficient by itself to supply an independent set of order $d$ for (TS). This observation is separate from the formal proof.
 
 ## Reproduce
